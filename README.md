@@ -1,5 +1,5 @@
 # 💫 About Me:
-### Hi, I'm Manu 👋, FullStack developer, formed in **[42 Madrid Telefónica](https://www.42madrid.com/en/)** and **[Medac](https://medac.es)**.
+### Hi, I'm Manu 👋, developer formed in **[42 Madrid Telefónica](https://www.42madrid.com/en/)**.
 🔭 I’m currently working on Billber.
 
 👨‍💻 All of my projects are available at [https://www.msierra.dev/](https://www.msierra.dev/)
